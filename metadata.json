@@ -1,0 +1,6 @@
+{
+  "name": "WorkVibe AI",
+  "description": "Discover curated AI tools and high-paying freelance gigs in one unified dark-mode platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
